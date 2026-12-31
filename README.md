@@ -1,11 +1,16 @@
-# KGLiDS - Linked Data Science Powered by Knowledge Graphs
+# KGLiDS: A Platform for Semantic Abstraction, Linking, and Automation of Data Science
 
-![KGLiDS_architecture](docs/graphics/kglids_architecture.jpg)
+KGLiDS builds a knowledge graph from datasets and data science pipelines. The graph captures what the datasets and scripts mean and how they are connected. KGLiDS uses it for data discovery, data cleaning, data transformation and AutoML.
 
+**Paper:** [KGLiDS: A Platform for Semantic Abstraction, Linking, and Automation of Data Science](https://doi.org/10.1109/ICDE60146.2024.00021), ICDE 2024. [Technical report](https://arxiv.org/abs/2303.02204)
 
-In recent years, we have witnessed the growing interest from academia and industry in applying data science technologies to analyze large amounts of data. While in this process a myriad of artifcats (datasets, pipeline scripts, etc.) are created, there has so far been no systematic attempt to holistically collect and exploit all the knowledge and experiences that are implicitly contained in those artifacts. Instead, data scientists resort to recovering information and experience from colleagues or learn via trial and error. 
-Hence, this paper presents a scalable system, KGLiDS, that employs machine learning and knowledge graph technologies to abstract and capture the semantics of data science artifacts and their connections. Based on this information KGLiDS enables a variety of downstream applications, such as data discovery and pipelines automation. 
-Our comprehensive evaluation covers use cases in data discovery, data cleaning, transformation, and AutoML and shows that KGLiDS is significantly faster with a lower memory footprint as the state of the art while achieving comparable or better accuracy.
+**Main result:** On the SANTOS Large data discovery benchmark, KGLiDS is 7.3× faster than SANTOS in preprocessing and 3.3× faster than Starmie in average query time.
+
+[Quickstart on Colab](#quickstart-on-colab) | [Installation](#installation) | [Citation](#citing-our-work)
+
+![KGLiDS architecture](docs/graphics/kglids_architecture.jpg)
+
+**Used by:** [RAGvis](https://github.com/google/ragvis), an open-source project from Google, builds its knowledge graph with KGLiDS.
 
 ## Quickstart on Colab
 Try out our [KGLiDS Colab Demo](https://colab.research.google.com/drive/1dDiGh1KwJibR2pVjiMXFpHIHxfgByYxZ?usp=sharing) and [KGLiDS DataPrep Demo](https://colab.research.google.com/drive/1_gjONJlQwumhSOP5k_9b0O6xdTR5Gqbq?usp=sharing) that demonstrates our APIs on Kaggle data!
