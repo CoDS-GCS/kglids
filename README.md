@@ -4,7 +4,7 @@ KGLiDS builds a knowledge graph from datasets and data science pipelines. The gr
 
 **Paper:** [KGLiDS: A Platform for Semantic Abstraction, Linking, and Automation of Data Science](https://doi.org/10.1109/ICDE60146.2024.00021), ICDE 2024. [Technical report](https://arxiv.org/abs/2303.02204)
 
-**Main result:** On the SANTOS Large data discovery benchmark, KGLiDS is 7.3× faster than SANTOS in preprocessing and 3.3× faster than Starmie in average query time.
+**Main result:** KGLiDS is significantly faster than the state of the art, with a lower memory footprint and comparable or better accuracy. The evaluation covers data discovery, data cleaning, data transformation and AutoML.
 
 [Quickstart on Colab](#quickstart-on-colab) | [Installation](#installation) | [Citation](#citing-our-work)
 
